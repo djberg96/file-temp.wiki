@@ -2,6 +2,10 @@ h2. Description
 
 The file-temp library is an alternate way to handle tempfile generation.
 
+h2. Installation
+
+<pre>gem install file-temp</pre>
+
 h2. Requirements
 
 ffi 0.5.0 or later
@@ -19,7 +23,3 @@ fh = File::Temp.new(false)
 fh.puts "world"
 fh.close # => Tempfile still on your filesystem
 </pre>
-
-h2. Installation
-
-gem install file-temp
