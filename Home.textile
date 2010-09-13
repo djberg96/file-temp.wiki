@@ -8,7 +8,8 @@ ffi 0.5.0 or later
 
 h2. Synopsis
 
-pre.. require 'file/temp'
+<pre>
+require 'file/temp'
 
 fh = File::Temp.new
 fh.puts "hello"
@@ -17,6 +18,7 @@ fh.close # => Tempfile automatically deleted
 fh = File::Temp.new(false)
 fh.puts "world"
 fh.close # => Tempfile still on your filesystem
+</pre>
 
 h2. Installation
 
