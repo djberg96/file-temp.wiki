@@ -8,7 +8,7 @@ h2. Installation
 
 h2. Requirements
 
-ffi 0.5.0 or later
+ffi 1.0.0 or later
 
 h2. Synopsis
 
