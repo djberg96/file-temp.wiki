@@ -1,18 +1,18 @@
-h2. Description
+## Description
 
 The file-temp library is an alternate way to handle tempfile generation.
 
-h2. Installation
+## Installation
 
 <pre>gem install file-temp</pre>
 
-h2. Requirements
+## Requirements
 
 ffi 1.0.0 or later
 
-h2. Synopsis
+## Synopsis
 
-<pre>
+```
 require 'file/temp'
 
 fh = File::Temp.new
@@ -22,7 +22,7 @@ fh.close # => Tempfile automatically deleted
 fh = File::Temp.new(delete: false)
 fh.puts "world"
 fh.close # => Tempfile still on your filesystem
-</pre>
+```
 Other possible constructor options are:
 
 * `directory:` - Explicitly specify which directory you want to use instead of TMPDIR.
