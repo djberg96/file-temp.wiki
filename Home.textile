@@ -23,3 +23,7 @@ fh = File::Temp.new(delete: false)
 fh.puts "world"
 fh.close # => Tempfile still on your filesystem
 </pre>
+Other possible constructor options are:
+
+* directory - Explicitly specify which directory you want to use instead of TMPDIR.
+* options - options hash passed directory to the `File.open` constructor.
