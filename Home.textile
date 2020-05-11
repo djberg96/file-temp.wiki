@@ -19,7 +19,7 @@ fh = File::Temp.new
 fh.puts "hello"
 fh.close # => Tempfile automatically deleted
 
-fh = File::Temp.new(false)
+fh = File::Temp.new(delete: false)
 fh.puts "world"
 fh.close # => Tempfile still on your filesystem
 </pre>
