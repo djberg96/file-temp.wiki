@@ -26,5 +26,5 @@ fh.close # => Tempfile still on your filesystem
 Other possible constructor options are:
 
 * `directory:` - Explicitly specify which directory you want to use instead of TMPDIR.
-* `options:` - options hash passed directory to the `File.open` constructor.
+* `options:` - options hash passed directly to the `File.open` constructor.
 * `template:` - A template for the tempfile name. The default is "rb_file_temp_XXXXXX".
