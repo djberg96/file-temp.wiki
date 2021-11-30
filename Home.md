@@ -12,7 +12,7 @@ ffi 1.0.0 or later
 
 ## Synopsis
 
-```
+```ruby
 require 'file/temp'
 
 fh = File::Temp.new
